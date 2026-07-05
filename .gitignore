@@ -13,3 +13,10 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Zip files & temp scripts
+*.zip
+*.zip.zip
+fix_key.ps1
+desktop.ini
+.kotlin/
